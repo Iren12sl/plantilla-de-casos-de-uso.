@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Plantilla de Caso de Uso</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Inter', sans-serif;
+      margin: 0;
+      background: #f0f2f5;
+      color: #333;
+    }
+    header {
+      background: #e63946;
+      color: #fff;
+      padding: 20px;
+      text-align: center;
+      font-size: 24px;
+      font-weight: 600;
+      letter-spacing: 1px;
+    }
+    .container {
+      max-width: 900px;
+      margin: 40px auto;
+      background: #fff;
+      padding: 30px;
+      border-radius: 12px;
+      box-shadow: 0 6px 18px rgba(0,0,0,0.1);
+    }
+    h2 {
+      margin-bottom: 20px;
+      color: #1d3557;
+      font-weight: 600;
+    }
+    .form-group {
+      margin-bottom: 20px;
+    }
+    label {
+      font-weight: 600;
+      display: block;
+      margin-bottom: 8px;
+      color: #457b9d;
+    }
+    input, textarea {
+      width: 100%;
+      padding: 12px;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      font-size: 14px;
+      transition: border-color 0.3s;
+      background: #f9f9f9;
+    }
+    input:focus, textarea:focus {
+      border-color: #e63946;
+      outline: none;
+      background: #fff;
+    }
+    textarea {
+      resize: vertical;
+    }
+    .btn {
+      display: inline-block;
+      padding: 14px 28px;
+      background: #e63946;
+      color: #fff;
+      border: none;
+      border-radius: 8px;
+      font-size: 16px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background 0.3s;
+      margin-top: 20px;
+    }
+    .btn:hover {
+      background: #d62839;
+    }
+    footer {
+      text-align: center;
+      margin-top: 30px;
+      font-size: 13px;
+      color: #6c757d;
+    }
+  </style>
+</head>
+<body>
+  <header>📄 Plantilla de Caso de Uso</header>
+  <div class="container">
+    <h2>Detalles del Caso de Uso</h2>
+    
+    <div class="form-group">
+      <label>Nombre del Caso de Uso:</label>
+      <input type="text" placeholder="Ejemplo: Registrar Usuario">
+    </div>
+
+    <div class="form-group">
+      <label>Actor(es):</label>
+      <input type="text" placeholder="Ejemplo: Usuario, Administrador">
+    </div>
+
+    <div class="form-group">
+      <label>Descripción:</label>
+      <textarea rows="3" placeholder="Breve descripción del caso de uso"></textarea>
+    </div>
+
+    <div class="form-group">
+      <label>Precondiciones:</label>
+      <textarea rows="3" placeholder="Condiciones necesarias antes de iniciar"></textarea>
+    </div>
+
+    <div class="form-group">
+      <label>Flujo Principal:</label>
+      <textarea rows="5" placeholder="Pasos principales del caso de uso"></textarea>
+    </div>
+
+    <div class="form-group">
+      <label>Flujos Alternativos:</label>
+      <textarea rows="5" placeholder="Variaciones o excepciones"></textarea>
+    </div>
+
+    <div class="form-group">
+      <label>Postcondiciones:</label>
+      <textarea rows="3" placeholder="Estado final tras ejecutar el caso de uso"></textarea>
+    </div>
+
+    <button class="btn" onclick="window.print()">Imprimir en PDF</button>
+  </div>
+
+  <footer>
+    Basado en Kendall & Kendall (2011) - Análisis y Diseño de Sistemas
+  </footer>
+</body>
+</html>
